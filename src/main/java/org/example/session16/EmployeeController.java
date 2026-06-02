@@ -13,7 +13,7 @@ import java.util.List;
 public class EmployeeController {
 
     @GetMapping("/employees")
-    public List<Employee> getAllEmployees() {
+    public List<Employee> getEmployees() {
         return Arrays.asList(
                 new Employee(1L, "Nguyễn Công Hưởng", 15000.0),
                 new Employee(2L, "Phạm Tuấn Bình", 12000.0),
